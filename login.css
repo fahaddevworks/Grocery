@@ -1,0 +1,155 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.login-page {
+    width: 100%;
+    min-height: 100vh;
+    background-color: #306B4B;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.login-box {
+    width: 850px;
+    min-height: 500px;
+    background-color: white;
+    display: flex;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.login-left {
+    width: 45%;
+    background-color: #E17723;
+    color: white;
+    padding: 35px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.login-left h1 {
+    font-size: 30px;
+    margin-bottom: 35px;
+}
+
+.login-left h2 {
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.login-left p {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+.login-left img {
+    width: 100%;
+    height: 220px;
+    object-fit: contain;
+    margin-top: 15px;
+}
+
+.login-right {
+    width: 55%;
+    padding: 55px 45px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.login-right h2 {
+    color: #306B4B;
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+.sub-text {
+    color: #777;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+.login-right label {
+    display: block;
+    font-size: 14px;
+    color: #333;
+    margin: 18px 0 8px;
+}
+
+.login-right input {
+    width: 100%;
+    height: 45px;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    outline: none;
+    font-size: 14px;
+}
+
+.login-right input:focus {
+    border-color: #306B4B;
+}
+
+.forgot {
+    display: block;
+    text-align: right;
+    color: #E17723;
+    text-decoration: none;
+    font-size: 13px;
+    margin-top: 12px;
+}
+
+.login-right button {
+    width: 100%;
+    height: 46px;
+    background-color: #306B4B;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    margin-top: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-right button:hover {
+    background-color: #E17723;
+}
+
+.bottom-text {
+    text-align: center;
+    font-size: 14px;
+    color: #666;
+    margin-top: 25px;
+}
+
+.bottom-text a {
+    color: #E17723;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+
+.back-home {
+    color: #306B4B;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 25px;
+    transition: 0.3s;
+}
+
+.back-home:hover {
+    color: #E17723;
+    transform: translateX(-4px);
+}
